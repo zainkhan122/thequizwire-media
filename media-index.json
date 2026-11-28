@@ -419,6 +419,23 @@
    "url": "https://zainkhan122.github.io/thequizwire-media/media/8c16f0bcf961/Which-country-DISCOVERED-penicillin_cover.jpg",
    "kind": "cover",
    "pushed_at": "2026-11-27T17:53:24+00:00"
+  },
+  "media/f3d906610e0b/Which-country-made-the-FIRST-X-ray-image.mp4": {
+   "episode": "ep14-first-x-ray-germany-roentgen",
+   "stem": "Which-country-made-the-FIRST-X-ray-image",
+   "size": 33358839,
+   "sha256": "f3d906610e0be4f599498a037841205768954d70aa3736d9f89b7a660f02d402",
+   "url": "https://zainkhan122.github.io/thequizwire-media/media/f3d906610e0b/Which-country-made-the-FIRST-X-ray-image.mp4",
+   "pushed_at": "2026-11-28T18:32:33+00:00"
+  },
+  "media/f3d906610e0b/Which-country-made-the-FIRST-X-ray-image_cover.jpg": {
+   "episode": "ep14-first-x-ray-germany-roentgen",
+   "stem": "Which-country-made-the-FIRST-X-ray-image",
+   "size": 584285,
+   "sha256": "d11c6502c37a16c79cc3e9034a4bcb4d0ceccd8072be099db02d7e77b42d6d49",
+   "url": "https://zainkhan122.github.io/thequizwire-media/media/f3d906610e0b/Which-country-made-the-FIRST-X-ray-image_cover.jpg",
+   "kind": "cover",
+   "pushed_at": "2026-11-28T18:32:33+00:00"
   }
  }
 }
