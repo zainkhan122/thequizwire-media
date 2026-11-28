@@ -487,6 +487,23 @@
    "url": "https://zainkhan122.github.io/thequizwire-media/media/ae560b0cb17c/Where-do-the-MOST-bird-species-live_cover.jpg",
    "kind": "cover",
    "pushed_at": "2026-11-28T18:53:29+00:00"
+  },
+  "media/b1c831a4b5e5/How-many-peaks-above-eight-thousand-metres-stand-in-NEPAL.mp4": {
+   "episode": "ep32-eight-thousanders-nepal",
+   "stem": "How-many-peaks-above-eight-thousand-metres-stand-in-NEPAL",
+   "size": 43705551,
+   "sha256": "b1c831a4b5e5264bcbe091abb3d47b99b7de9d447ecefdc3a505c432b191fa61",
+   "url": "https://zainkhan122.github.io/thequizwire-media/media/b1c831a4b5e5/How-many-peaks-above-eight-thousand-metres-stand-in-NEPAL.mp4",
+   "pushed_at": "2026-11-28T19:10:11+00:00"
+  },
+  "media/b1c831a4b5e5/How-many-peaks-above-eight-thousand-metres-stand-in-NEPAL_cover.jpg": {
+   "episode": "ep32-eight-thousanders-nepal",
+   "stem": "How-many-peaks-above-eight-thousand-metres-stand-in-NEPAL",
+   "size": 729064,
+   "sha256": "6b007ee60a7201ee17d0dc3a2882b0eec007c124215b83942a1d4bc90153ab46",
+   "url": "https://zainkhan122.github.io/thequizwire-media/media/b1c831a4b5e5/How-many-peaks-above-eight-thousand-metres-stand-in-NEPAL_cover.jpg",
+   "kind": "cover",
+   "pushed_at": "2026-11-28T19:10:11+00:00"
   }
  }
 }
