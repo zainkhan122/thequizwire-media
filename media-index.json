@@ -453,6 +453,40 @@
    "url": "https://zainkhan122.github.io/thequizwire-media/media/2e9d69686dc7/Which-country-DISCOVERED-penicillin_cover.jpg",
    "kind": "cover",
    "pushed_at": "2026-11-28T18:36:31+00:00"
+  },
+  "media/34fe0cfd009b/Which-country-INVENTED-table-tennis.mp4": {
+   "episode": "ep22-table-tennis-invented-england",
+   "stem": "Which-country-INVENTED-table-tennis",
+   "size": 26026534,
+   "sha256": "34fe0cfd009b9ba4418940f751a14d08c6e8352bb21afae076637c0a7268e457",
+   "url": "https://zainkhan122.github.io/thequizwire-media/media/34fe0cfd009b/Which-country-INVENTED-table-tennis.mp4",
+   "pushed_at": "2026-11-28T18:53:29+00:00"
+  },
+  "media/ae560b0cb17c/Where-do-the-MOST-bird-species-live.mp4": {
+   "episode": "ep20-most-bird-species-colombia",
+   "stem": "Where-do-the-MOST-bird-species-live",
+   "size": 23393404,
+   "sha256": "ae560b0cb17c1becf39bad1e358bbef7e1f791612a964abcb599f97ecaba1072",
+   "url": "https://zainkhan122.github.io/thequizwire-media/media/ae560b0cb17c/Where-do-the-MOST-bird-species-live.mp4",
+   "pushed_at": "2026-11-28T18:53:29+00:00"
+  },
+  "media/34fe0cfd009b/Which-country-INVENTED-table-tennis_cover.jpg": {
+   "episode": "ep22-table-tennis-invented-england",
+   "stem": "Which-country-INVENTED-table-tennis",
+   "size": 576322,
+   "sha256": "3a5e11e4820fa5dd2a902bc26118c797baf39b678b3dc0e938daff6025b1f361",
+   "url": "https://zainkhan122.github.io/thequizwire-media/media/34fe0cfd009b/Which-country-INVENTED-table-tennis_cover.jpg",
+   "kind": "cover",
+   "pushed_at": "2026-11-28T18:53:29+00:00"
+  },
+  "media/ae560b0cb17c/Where-do-the-MOST-bird-species-live_cover.jpg": {
+   "episode": "ep20-most-bird-species-colombia",
+   "stem": "Where-do-the-MOST-bird-species-live",
+   "size": 651615,
+   "sha256": "34d00b03952c4f7c9ef5d49150fbb96a212ea0e13ff1d34b8582bf92d4a481a1",
+   "url": "https://zainkhan122.github.io/thequizwire-media/media/ae560b0cb17c/Where-do-the-MOST-bird-species-live_cover.jpg",
+   "kind": "cover",
+   "pushed_at": "2026-11-28T18:53:29+00:00"
   }
  }
 }
