@@ -556,6 +556,40 @@
    "url": "https://zainkhan122.github.io/thequizwire-media/media/0180440882bd/Which-nation-drinks-the-MOST-coffee-per-person_cover.jpg",
    "kind": "cover",
    "pushed_at": "2026-11-30T19:33:30+00:00"
+  },
+  "media/41a9dcaf8337/Which-animal-has-the-STRONGEST-bite.mp4": {
+   "episode": "ep21-strongest-bite-saltwater-crocodile",
+   "stem": "Which-animal-has-the-STRONGEST-bite",
+   "size": 22316938,
+   "sha256": "41a9dcaf8337a96902d245cc5412a853fa97531337eba9dec20fb7fbc24ee5da",
+   "url": "https://zainkhan122.github.io/thequizwire-media/media/41a9dcaf8337/Which-animal-has-the-STRONGEST-bite.mp4",
+   "pushed_at": "2026-12-01T00:34:03+00:00"
+  },
+  "media/5e06ce625ce1/Where-was-the-FIRST-FIFA-World-Cup-played.mp4": {
+   "episode": "ep24-first-world-cup-uruguay",
+   "stem": "Where-was-the-FIRST-FIFA-World-Cup-played",
+   "size": 18755908,
+   "sha256": "5e06ce625ce180b30385abf4a7dd325bc0bbe938a2876415f27bbbdf48a47f2c",
+   "url": "https://zainkhan122.github.io/thequizwire-media/media/5e06ce625ce1/Where-was-the-FIRST-FIFA-World-Cup-played.mp4",
+   "pushed_at": "2026-12-01T00:34:03+00:00"
+  },
+  "media/41a9dcaf8337/Which-animal-has-the-STRONGEST-bite_cover.jpg": {
+   "episode": "ep21-strongest-bite-saltwater-crocodile",
+   "stem": "Which-animal-has-the-STRONGEST-bite",
+   "size": 695181,
+   "sha256": "95c7f6f921577d1be2392cf5b1855cf165c02d7f81e9d3d65f5309ec7b1dd944",
+   "url": "https://zainkhan122.github.io/thequizwire-media/media/41a9dcaf8337/Which-animal-has-the-STRONGEST-bite_cover.jpg",
+   "kind": "cover",
+   "pushed_at": "2026-12-01T00:34:03+00:00"
+  },
+  "media/5e06ce625ce1/Where-was-the-FIRST-FIFA-World-Cup-played_cover.jpg": {
+   "episode": "ep24-first-world-cup-uruguay",
+   "stem": "Where-was-the-FIRST-FIFA-World-Cup-played",
+   "size": 502824,
+   "sha256": "4bcca010eb75c0e35940d6490727979b5274282eede11cb8c324481eb1ff6ee6",
+   "url": "https://zainkhan122.github.io/thequizwire-media/media/5e06ce625ce1/Where-was-the-FIRST-FIFA-World-Cup-played_cover.jpg",
+   "kind": "cover",
+   "pushed_at": "2026-12-01T00:34:03+00:00"
   }
  }
 }
