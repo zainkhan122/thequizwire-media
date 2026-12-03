@@ -624,6 +624,23 @@
    "url": "https://zainkhan122.github.io/thequizwire-media/media/e941de5d7880/Who-drinks-the-MOST-tea-per-person_cover.jpg",
    "kind": "cover",
    "pushed_at": "2026-12-02T02:56:25+00:00"
+  },
+  "media/07e57af202aa/Where-is-the-WETTEST-place-on-Earth.mp4": {
+   "episode": "ep33-wettest-place-mawsynram-india",
+   "stem": "Where-is-the-WETTEST-place-on-Earth",
+   "size": 32144893,
+   "sha256": "07e57af202aa8a4edc627e7474aec9c38dc123220a12e1eca4522021f2e84624",
+   "url": "https://zainkhan122.github.io/thequizwire-media/media/07e57af202aa/Where-is-the-WETTEST-place-on-Earth.mp4",
+   "pushed_at": "2026-12-03T07:45:41+00:00"
+  },
+  "media/07e57af202aa/Where-is-the-WETTEST-place-on-Earth_cover.jpg": {
+   "episode": "ep33-wettest-place-mawsynram-india",
+   "stem": "Where-is-the-WETTEST-place-on-Earth",
+   "size": 678000,
+   "sha256": "2f49e8bcd7c7f4e2660c629eb70346475bd7850a8520ee55330cd8d942d0ec10",
+   "url": "https://zainkhan122.github.io/thequizwire-media/media/07e57af202aa/Where-is-the-WETTEST-place-on-Earth_cover.jpg",
+   "kind": "cover",
+   "pushed_at": "2026-12-03T07:45:41+00:00"
   }
  }
 }
