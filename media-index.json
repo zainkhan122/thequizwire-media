@@ -632,6 +632,23 @@
    "url": "https://zainkhan122.github.io/thequizwire-media/media/07e57af202aa/Where-is-the-WETTEST-place-on-Earth_cover.jpg",
    "kind": "cover",
    "pushed_at": "2026-12-03T07:45:41+00:00"
+  },
+  "media/243383802fb4/Which-country-is-home-to-the-SMALLEST-bird.mp4": {
+   "episode": "ep23-smallest-bird-bee-hummingbird-cuba",
+   "stem": "Which-country-is-home-to-the-SMALLEST-bird",
+   "size": 19129220,
+   "sha256": "243383802fb4a73c08fcedd13a10e29ae07dec2a7111d53e3571ae86df2445c5",
+   "url": "https://zainkhan122.github.io/thequizwire-media/media/243383802fb4/Which-country-is-home-to-the-SMALLEST-bird.mp4",
+   "pushed_at": "2026-12-04T15:05:48+00:00"
+  },
+  "media/243383802fb4/Which-country-is-home-to-the-SMALLEST-bird_cover.jpg": {
+   "episode": "ep23-smallest-bird-bee-hummingbird-cuba",
+   "stem": "Which-country-is-home-to-the-SMALLEST-bird",
+   "size": 531531,
+   "sha256": "260a61ca14ddbac44de7eddec6d481984c8a588b502f5690a280a772f3d296c5",
+   "url": "https://zainkhan122.github.io/thequizwire-media/media/243383802fb4/Which-country-is-home-to-the-SMALLEST-bird_cover.jpg",
+   "kind": "cover",
+   "pushed_at": "2026-12-04T15:05:48+00:00"
   }
  }
 }
