@@ -666,6 +666,23 @@
    "url": "https://zainkhan122.github.io/thequizwire-media/media/861b41bff77e/Which-country-is-home-to-the-SMALLEST-bird_cover.jpg",
    "kind": "cover",
    "pushed_at": "2026-12-04T18:07:13+00:00"
+  },
+  "media/8644da811fa0/Which-river-crosses-the-Equator-TWICE.mp4": {
+   "episode": "ep34-river-crosses-equator-twice-congo",
+   "stem": "Which-river-crosses-the-Equator-TWICE",
+   "size": 28374786,
+   "sha256": "8644da811fa07def8f7ad851e22c1fde6c1084337a3daf820a00ac7176f0d294",
+   "url": "https://zainkhan122.github.io/thequizwire-media/media/8644da811fa0/Which-river-crosses-the-Equator-TWICE.mp4",
+   "pushed_at": "2026-12-05T15:51:47+00:00"
+  },
+  "media/8644da811fa0/Which-river-crosses-the-Equator-TWICE_cover.jpg": {
+   "episode": "ep34-river-crosses-equator-twice-congo",
+   "stem": "Which-river-crosses-the-Equator-TWICE",
+   "size": 542545,
+   "sha256": "2d26a14965e0641359dd05b4d7701a623e0852e9dddb50a9f17333ef0d343be4",
+   "url": "https://zainkhan122.github.io/thequizwire-media/media/8644da811fa0/Which-river-crosses-the-Equator-TWICE_cover.jpg",
+   "kind": "cover",
+   "pushed_at": "2026-12-05T15:51:47+00:00"
   }
  }
 }
