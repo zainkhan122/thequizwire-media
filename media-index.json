@@ -684,5 +684,20 @@
    "kind": "cover",
    "pushed_at": "2026-12-05T15:51:47+00:00"
   }
+ },
+ "release_assets": {
+  "longform-media-wild-files-vol-1-54a8a209aa9b1d47/wild-files-vol-1.social.mp4": {
+   "episode": "wild-files-vol-1",
+   "stem": "wild-files-vol-1",
+   "kind": "longform-release",
+   "release_tag": "longform-media-wild-files-vol-1-54a8a209aa9b1d47",
+   "release_id": 478823447,
+   "asset_id": 867210189,
+   "asset_name": "wild-files-vol-1.social.mp4",
+   "size": 84151384,
+   "sha256": "f5326e7d46eb76e55f6497e1317472fab8d5aff6fe401d59982be69bf4c3ee26",
+   "url": "https://github.com/zainkhan122/thequizwire-media/releases/download/longform-media-wild-files-vol-1-54a8a209aa9b1d47/wild-files-vol-1.social.mp4",
+   "pushed_at": "2026-12-11T20:53:08+00:00"
+  }
  }
 }
