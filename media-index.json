@@ -698,6 +698,19 @@
    "sha256": "f5326e7d46eb76e55f6497e1317472fab8d5aff6fe401d59982be69bf4c3ee26",
    "url": "https://github.com/zainkhan122/thequizwire-media/releases/download/longform-media-wild-files-vol-1-54a8a209aa9b1d47/wild-files-vol-1.social.mp4",
    "pushed_at": "2026-12-11T20:54:35+00:00"
+  },
+  "longform-media-sports-sprint-vol-1-8429308087e0092e/sports-sprint-vol-1.social.mp4": {
+   "episode": "sports-sprint-vol-1",
+   "stem": "sports-sprint-vol-1",
+   "kind": "longform-release",
+   "release_tag": "longform-media-sports-sprint-vol-1-8429308087e0092e",
+   "release_id": 478903018,
+   "asset_id": 867473179,
+   "asset_name": "sports-sprint-vol-1.social.mp4",
+   "size": 80843292,
+   "sha256": "c7ecf152c9e67b7be041d0422afa7e1bb262c18f8d950496531c661c199c7509",
+   "url": "https://github.com/zainkhan122/thequizwire-media/releases/download/longform-media-sports-sprint-vol-1-8429308087e0092e/sports-sprint-vol-1.social.mp4",
+   "pushed_at": "2026-12-11T22:11:23+00:00"
   }
  }
 }
